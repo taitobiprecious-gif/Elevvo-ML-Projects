@@ -4,7 +4,7 @@ Projects completed by Precious Atanda for the Elevvo Pathways Machine Learning i
 
 | Task | Project | Status | Links |
 |---|---|---|---|
-| 1 | Movie Recommendation System | In progress | Coming soon |
+| 1 | Movie Recommendation System | Complete | [Project folder](Task-1-Movie-Recommendation) |
 | 2 | Loan Approval Prediction | Complete | [Project folder](Task-2-Loan-Approval-Prediction) · [Live app](https://precious-loan-approval.streamlit.app/) |
 
-**Tools:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit
+**Tools:** Python, Pandas, NumPy, Scikit-learn, SciPy, Matplotlib, Seaborn, Streamlit
